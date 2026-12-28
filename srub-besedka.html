@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тариф «С собой»: пятеро липчан унесли с базы отдыха бревенчатую беседку и наутро забыли, где её оставили — Gorod48.ru</title>
+
+  <!-- OpenGraph для мессенджеров -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Gorod48.ru">
+  <meta property="og:title" content="Тариф «С собой»: пятеро липчан унесли с базы отдыха бревенчатую беседку и наутро забыли, где её оставили">
+  <meta property="og:description" content="Отдыхавшим настолько приглянулся арендованный у реки домик, что компания впятером взвалила его на плечи и ушла в ночь, аккуратно оставив на снегу один лишь мангал. Вернуть постройку не помогли ни приезд полиции, ни суровый звонок смотрителя базы — сами похитители ничего не помнят.">
+  <meta property="og:image" content="./media/logo-ogorod48.png">
+
+  <!-- Старый дизайн Gorod48.ru встроен автономно, чтобы не конфликтовать с assets/style.css портала Ogorod48 -->
+  <style>
+:root {
+  --g48-green: #2ea836;
+  --g48-green-dark: #248a2b;
+  --g48-red: #e53935;
+  --g48-blue: #1976d2;
+  --text-main: #1a1a1a;
+  --text-muted: #757575;
+  --border-light: #e6e8eb;
+  --bg-card: #f7f8fa;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #ffffff;
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--g48-green); }
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* TOP HEADER */
+.top-header {
+  border-bottom: 1px solid var(--border-light);
+  padding: 11px 0;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.top-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #222;
+  padding: 5px;
+  border-radius: 4px;
+}
+.icon-btn:hover { background: #f3f4f6; }
+
+.logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.logo-wrap:hover { color: inherit; }
+
+.logo-text {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+  color: #111;
+  line-height: 1;
+}
+.logo-text span { color: var(--g48-green); }
+
+.age-badge {
+  font-size: 12px;
+  color: #9e9e9e;
+  font-weight: 600;
+}
+
+.rates {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--g48-red);
+  margin-left: 6px;
+}
+
+.weather-badge {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #424242;
+  background: #f3f4f6;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-link {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  border-radius: 4px;
+}
+.social-link:hover { background: #f3f4f6; color: #111; }
+
+/* SUB NAV */
+.sub-nav {
+  border-bottom: 1px solid var(--border-light);
+  padding: 9px 0;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+.sub-nav::-webkit-scrollbar { display: none; }
+
+.sub-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 13.5px;
+  color: #555;
+}
+
+.sub-nav-list span.dot { color: #ccc; }
+.sub-nav-list a.active-cat { color: var(--g48-green); font-weight: 700; }
+
+.bfm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #222;
+  font-weight: 600;
+}
+
+.bfm-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  background: #ff5722;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 9px;
+}
+
+.nav-blue { color: var(--g48-blue); font-weight: 600; }
+.nav-green { color: var(--g48-green); font-weight: 600; }
+
+/* TOP TICKER STRIP (VISIBLE ON MOBILE & DESKTOP) */
+.hot-strip {
+  background: #f5f7f9;
+  border-bottom: 1px solid var(--border-light);
+  padding: 10px 0;
+}
+
+.hot-strip-inner {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.hot-strip-inner::-webkit-scrollbar { display: none; }
+
+.hot-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--g48-red);
+  white-space: nowrap;
+  padding-right: 4px;
+}
+
+.hot-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--g48-red);
+  flex-shrink: 0;
+}
+
+.hot-card {
+  flex: 0 0 265px;
+  background: #fff;
+  border: 1px solid var(--border-light);
+  border-radius: 5px;
+  padding: 8px 11px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.15s;
+}
+.hot-card:hover { border-color: var(--g48-green); }
+.hot-card.current {
+  border-left: 3px solid var(--g48-green);
+  background: #fcfffc;
+}
+
+.hot-card-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1f1f1f;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.hot-card-meta {
+  font-size: 11px;
+  color: #8c8c8c;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* MOBILE DRAWER MENU */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 90;
+  display: none;
+}
+.drawer-backdrop.open { display: block; }
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  left: -310px;
+  width: 295px;
+  max-width: 85vw;
+  height: 100vh;
+  background: #fff;
+  z-index: 100;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+  transition: left 0.22s ease;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.mobile-drawer.open { left: 0; }
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.drawer-section {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.drawer-section-title {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8c8c8c;
+  margin-bottom: 10px;
+}
+
+.drawer-story-link {
+  display: block;
+  padding: 9px 0;
+  border-bottom: 1px solid #f2f2f2;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1a1a1a;
+}
+.drawer-story-link:last-child { border-bottom: none; }
+.drawer-story-cat {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--g48-green);
+  margin-bottom: 2px;
+}
+
+.drawer-cats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 13.5px;
+  color: #444;
+}
+
+/* MAIN GRID */
+.main-layout {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 34px;
+  padding: 22px 0 60px;
+  align-items: start;
+}
+
+/* SIDEBAR */
+.sidebar {
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  padding: 16px;
+  background: #fff;
+}
+
+.sidebar-tabs {
+  display: flex;
+  gap: 16px;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #9e9e9e;
+  padding-bottom: 10px;
+  margin-bottom: -11px;
+  border-bottom: 2px solid transparent;
+}
+.tab-btn.active {
+  color: var(--g48-green);
+  border-bottom-color: var(--g48-green);
+}
+
+.news-feed-item {
+  padding: 11px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.news-feed-item:last-child { border-bottom: none; padding-bottom: 0; }
+.news-feed-item:first-child { padding-top: 0; }
+
+.news-feed-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1f1f1f;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.news-feed-item.featured-link .news-feed-title {
+  color: #111;
+}
+
+.news-feed-cat {
+  font-size: 12px;
+  color: #9e9e9e;
+}
+
+/* ARTICLE */
+.article-column {
+  max-width: 780px;
+  min-width: 0;
+}
+
+.article-meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.rubric-pill {
+  color: var(--g48-green);
+  font-weight: 700;
+}
+
+.article-meta-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.views-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.font-toggle {
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  color: #222;
+  padding: 2px 7px;
+}
+.font-toggle:hover { background: #eaeaea; }
+
+h1.article-title {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.4px;
+  margin-bottom: 18px;
+  color: #111;
+}
+
+.article-lead {
+  font-size: 18.5px;
+  line-height: 1.55;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 22px;
+}
+
+/* VIDEO / MEDIA BOX */
+.media-box {
+  background: #121417;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 22px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-light);
+}
+
+.media-box video {
+  width: 100%;
+  max-width: 400px;
+  max-height: 680px;
+  display: block;
+  background: #000;
+}
+
+.video-placeholder {
+  display: none;
+  width: 100%;
+  padding: 44px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #1b2229 0%, #263238 100%);
+  color: #fff;
+}
+.video-placeholder.visible { display: block; }
+.video-placeholder-badge {
+  display: inline-block;
+  background: var(--g48-red);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+.video-placeholder-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.video-placeholder-sub {
+  font-size: 13px;
+  color: #b0bec5;
+}
+
+.media-caption {
+  width: 100%;
+  background: #f6f7f8;
+  padding: 9px 14px;
+  font-size: 13px;
+  color: #555;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.watermark-tag {
+  font-weight: 700;
+  color: #9e9e9e;
+  white-space: nowrap;
+}
+
+/* ARTICLE BODY */
+.article-body {
+  font-size: 17px;
+  line-height: 1.68;
+  color: #222;
+}
+
+.article-body p {
+  margin-bottom: 18px;
+}
+
+.article-body.large-text { font-size: 19.5px; }
+
+/* IN-ARTICLE READ ALSO CALLOUT */
+.read-also-box {
+  margin: 22px 0;
+  padding: 14px 16px;
+  background: var(--bg-card);
+  border-left: 4px solid var(--g48-green);
+  border-radius: 0 6px 6px 0;
+}
+.read-also-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--g48-green);
+  margin-bottom: 5px;
+}
+.read-also-link {
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.38;
+  color: #111;
+  display: block;
+}
+
+/* TAGS */
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-light);
+}
+
+.tag-pill {
+  background: #f3f4f6;
+  color: #555;
+  font-size: 13px;
+  padding: 5px 12px;
+  border-radius: 16px;
+}
+
+/* RELATED CARDS BLOCK (RIGHT AFTER ARTICLE, BEFORE COMMENTS — GREAT FOR MOBILE) */
+.related-block {
+  margin-top: 28px;
+  padding: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+}
+
+.related-block-header {
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 14px;
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.related-card {
+  background: #fff;
+  border: 1px solid var(--border-light);
+  border-radius: 5px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.related-card:hover { border-color: var(--g48-green); }
+
+.related-card-cat {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--g48-green);
+  margin-bottom: 5px;
+}
+
+.related-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.related-card-meta {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+/* STATIC REALISTIC COMMENTS */
+.comments-block {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 2px solid var(--border-light);
+}
+
+.comments-header {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.comments-notice {
+  background: #f5f7f9;
+  border: 1px solid var(--border-light);
+  border-radius: 5px;
+  padding: 11px 14px;
+  font-size: 13.5px;
+  color: #616161;
+  margin-bottom: 18px;
+}
+
+.comment-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.comment-item:last-child { border-bottom: none; }
+
+.comment-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.comment-author { font-weight: 700; color: #222; }
+.comment-time { color: #9e9e9e; }
+.comment-text { font-size: 15px; color: #2b2b2b; line-height: 1.52; }
+
+.comment-votes {
+  margin-top: 8px;
+  display: flex;
+  gap: 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.vote-plus { color: var(--g48-green); }
+.vote-minus { color: #9e9e9e; }
+
+/* INDEX PAGE FEED */
+.feed-list-main {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.main-news-card {
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  padding: 18px;
+  background: #fff;
+  transition: border-color 0.15s;
+}
+.main-news-card:hover { border-color: var(--g48-green); }
+
+.main-news-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12.5px;
+  color: #8c8c8c;
+  margin-bottom: 8px;
+}
+
+.main-news-title {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #111;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.main-news-lead {
+  font-size: 15.5px;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.main-news-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--g48-green);
+  font-weight: 700;
+}
+
+/* FOOTER */
+.site-footer {
+  border-top: 1px solid var(--border-light);
+  background: #fafafa;
+  padding: 24px 0;
+  font-size: 12.5px;
+  color: #8c8c8c;
+}
+
+@media (max-width: 920px) {
+  .main-layout { grid-template-columns: 1fr; gap: 26px; }
+  .sidebar { order: 2; }
+  h1.article-title { font-size: 25px; }
+  .article-lead { font-size: 17px; }
+}
+
+@media (max-width: 600px) {
+  .rates, .weather-badge { display: none; }
+  .related-grid { grid-template-columns: 1fr; }
+  .hot-card { flex: 0 0 235px; }
+}
+
+.media-box img {
+  width: 100%;
+  max-width: 480px;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  background: #121417;
+}
+  </style>
+</head>
+<body>
+
+  <!-- MOBILE DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="toggleMobileMenu(false)"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Навигация по порталу">
+    <div class="drawer-header">
+      <a href="./index.html" class="logo-wrap">
+        <span class="logo-text">Gorod<span>48</span>.ru</span>
+        <span class="age-badge">16+</span>
+      </a>
+      <button class="icon-btn" onclick="toggleMobileMenu(false)" aria-label="Закрыть меню">✕</button>
+    </div>
+
+    <div class="drawer-section">
+      <div class="drawer-section-title">Главные материалы выпуска</div>
+      <a href="./srub-besedka.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Происшествия • Видео • Сейчас читаете</span>
+        Тариф «С собой»: пятеро липчан унесли с базы отдыха бревенчатую беседку и наутро забыли, где её оставили
+      </a>
+      <a href="./plekhanova-yama.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Общество • Видео</span>
+        «Это не халтура, а чёрная дыра»: ЖЭК списал вечную яму на ул. Плеханова на аномалию, а жильцы запустили туда карасей
+      </a>
+      <a href="./moscow-tir.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Происшествия</span>
+        Липчанин в московском тире «по-бекмамбетовски» поразил одной пулей две мишени — перед собой и за бетонной стеной за спиной
+      </a>
+      <a href="./timur-ford.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Общество</span>
+        Липчанин побил мировой рекорд по беспрерывной езде, проведя 84 часа за рулём «Форда»
+      </a>
+      <a href="./malibu-parking.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Происшествия</span>
+        В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья
+      </a>
+      <a href="./medvedev-dacha.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Спорт</span>
+        В Липецке местный житель разгромил Даниила Медведева со счётом 6:0, 6:0 после четырёхчасовых «переговоров» на даче
+      </a>
+      <a href="./zeleny-ostrov.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Общество • Суд</span>
+        Липчанин отдал 42 532 рубля 50 копеек за 34 минуты одиночества на Зеленом острове и подал иск на 4 млрд
+      </a>
+      <a href="./olesya-kabachok.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Общество</span>
+        В Липецке дачница вывела морозостойкий гигантский кабачок. Горожане в панике, специалисты кивают на НЛМК
+      </a>
+      <a href="./matvey-mayor.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Политика</span>
+        В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром. В кулуарах его уличили в низкой квалификации
+      </a>
+      <a href="./galina-lyzhi.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Общество • Видео</span>
+        «Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины набрал тысячи просмотров в сети
+      </a>
+      <a href="./index.html" class="drawer-story-link">
+        <span class="drawer-story-cat">Лента портала</span>
+        Все новости Липецка и области →
+      </a>
+    </div>
+
+    <div class="drawer-section">
+      <div class="drawer-section-title">Рубрики</div>
+      <div class="drawer-cats">
+        <a href="./index.html">Все новости</a>
+        <a href="./index.html?rubric=incidents">Происшествия</a>
+        <a href="./index.html?rubric=sport">Спорт</a>
+        <a href="./index.html?rubric=society">Общество</a>
+        <a href="./index.html?rubric=politics">Политика</a>
+        <a href="./index.html?rubric=video">Видео</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- TOP HEADER -->
+  <header class="top-header">
+    <div class="container top-header-inner">
+      <div class="header-left">
+        <button class="icon-btn" onclick="toggleMobileMenu(true)" aria-label="Меню">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="./index.html" class="logo-wrap" title="На главную">
+          <span class="logo-text">Gorod<span>48</span>.ru</span>
+          <span class="age-badge">16+</span>
+        </a>
+
+        <div class="rates">
+          <span>$82,19 ↑</span>
+          <span>€90,34 ↑</span>
+        </div>
+
+        <span class="weather-badge">Липецк -3°C</span>
+      </div>
+
+      <div class="header-right">
+        <a href="./index.html" class="social-link" title="Все новости">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SUB NAVIGATION -->
+  <nav class="sub-nav">
+    <div class="container sub-nav-list">
+      <a href="./index.html">Все новости</a><span class="dot">•</span>
+      <a href="./index.html?rubric=video">Видео</a><span class="dot">•</span>
+      <a href="./index.html?rubric=society">Общество</a><span class="dot">•</span>
+      <a href="./index.html?rubric=incidents" class="active-cat">Происшествия</a><span class="dot">•</span>
+      <a href="./index.html?rubric=sport">Спорт</a><span class="dot">•</span>
+      <a href="./index.html?rubric=politics">Политика</a><span class="dot">•</span>
+      <a href="./index.html?rubric=law" class="nav-green">Суды и право</a>
+    </div>
+  </nav>
+
+  <!-- TOP CROSS-LINK STRIP -->
+  <section class="hot-strip" aria-label="Главные новости Липецка">
+    <div class="container hot-strip-inner">
+      <div class="hot-label"><span class="hot-dot"></span>Главное</div>
+
+      <a href="./srub-besedka.html" class="hot-card current">
+        <div class="hot-card-title">Пятеро липчан унесли с базы отдыха бревенчатую беседку и наутро забыли, где её оставили</div>
+        <div class="hot-card-meta"><span>Происшествия • Видео</span><span>сегодня, 11:45</span></div>
+      </a>
+      <a href="./plekhanova-yama.html" class="hot-card">
+        <div class="hot-card-title">ЖЭК списал вечную яму на ул. Плеханова на чёрную дыру, а жильцы открыли там рыбалку</div>
+        <div class="hot-card-meta"><span>Общество • Видео</span><span>сегодня, 09:15</span></div>
+      </a>
+      <a href="./moscow-tir.html" class="hot-card">
+        <div class="hot-card-title">Липчанин в Москве поразил одной пулей две мишени — перед собой и за бетонной стеной</div>
+        <div class="hot-card-meta"><span>Происшествия</span><span>сегодня, 19:20</span></div>
+      </a>
+      <a href="./timur-ford.html" class="hot-card">
+        <div class="hot-card-title">Липчанин побил мировой рекорд по беспрерывной езде, проведя 84 часа за рулём «Форда»</div>
+        <div class="hot-card-meta"><span>Общество</span><span>сегодня, 16:40</span></div>
+      </a>
+      <a href="./malibu-parking.html" class="hot-card">
+        <div class="hot-card-title">В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья</div>
+        <div class="hot-card-meta"><span>Происшествия</span><span>сегодня, 12:18</span></div>
+      </a>
+      <a href="./medvedev-dacha.html" class="hot-card">
+        <div class="hot-card-title">Липчанин разгромил Даниила Медведева со счётом 6:0, 6:0 после четырёхчасовых «переговоров» на даче</div>
+        <div class="hot-card-meta"><span>Спорт</span><span>сегодня, 13:20</span></div>
+      </a>
+      <a href="./zeleny-ostrov.html" class="hot-card">
+        <div class="hot-card-title">Липчанин отдал 42 532 рубля за 34 минуты одиночества на Зеленом острове и подал иск на 4 млрд</div>
+        <div class="hot-card-meta"><span>Общество</span><span>сегодня, 10:41</span></div>
+      </a>
+      <a href="./olesya-kabachok.html" class="hot-card">
+        <div class="hot-card-title">В Липецке дачница вывела морозостойкий гигантский кабачок. Специалисты кивают на НЛМК</div>
+        <div class="hot-card-meta"><span>Общество</span><span>сегодня, 15:10</span></div>
+      </a>
+      <a href="./matvey-mayor.html" class="hot-card">
+        <div class="hot-card-title">В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром</div>
+        <div class="hot-card-meta"><span>Политика</span><span>сегодня, 14:05</span></div>
+      </a>
+      <a href="./galina-lyzhi.html" class="hot-card">
+        <div class="hot-card-title">«Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины набрал тысячи просмотров</div>
+        <div class="hot-card-meta"><span>Видео • Общество</span><span>вчера, 18:15</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container main-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-tabs">
+        <button class="tab-btn active" onclick="switchTab('popular', this)">ПОПУЛЯРНОЕ</button>
+        <button class="tab-btn" onclick="switchTab('commented', this)">КОММЕНТИРУЮТ</button>
+      </div>
+
+      <div id="feed-popular">
+        <div class="news-feed-item featured-link">
+          <a href="./srub-besedka.html" class="news-feed-title">Тариф «С собой»: пятеро липчан унесли с базы отдыха бревенчатую беседку и наутро забыли, где её оставили</a>
+          <div class="news-feed-cat">Происшествия</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./timur-ford.html" class="news-feed-title">Липчанин побил мировой рекорд по беспрерывной езде, проведя 84 часа за рулём «Форда»</a>
+          <div class="news-feed-cat">Общество</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./plekhanova-yama.html" class="news-feed-title">«Это не халтура, а чёрная дыра»: ЖЭК списал вечную яму на ул. Плеханова на аномалию, а жильцы запустили туда карасей</a>
+          <div class="news-feed-cat">Общество</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./olesya-kabachok.html" class="news-feed-title">В Липецке дачница вывела морозостойкий гигантский кабачок. Горожане в панике, специалисты кивают на НЛМК</a>
+          <div class="news-feed-cat">Общество</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./moscow-tir.html" class="news-feed-title">Липчанин в московском тире «по-бекмамбетовски» поразил одной пулей две мишени — перед собой и за бетонной стеной за спиной</a>
+          <div class="news-feed-cat">Происшествия</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./matvey-mayor.html" class="news-feed-title">В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром. В кулуарах его уличили в низкой квалификации</a>
+          <div class="news-feed-cat">Политика</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./medvedev-dacha.html" class="news-feed-title">В Липецке местный житель разгромил Даниила Медведева со счётом 6:0, 6:0 после четырёхчасовых «переговоров» на даче</a>
+          <div class="news-feed-cat">Спорт</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./malibu-parking.html" class="news-feed-title">В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья</a>
+          <div class="news-feed-cat">Происшествия</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./zeleny-ostrov.html" class="news-feed-title">Липчанин отдал 42 532 рубля 50 копеек за 34 минуты одиночества на Зеленом острове и подал иск на 4 млрд</a>
+          <div class="news-feed-cat">Общество</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./galina-lyzhi.html" class="news-feed-title">«Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины набрал тысячи просмотров в сети</a>
+          <div class="news-feed-cat">Общество • Видео</div>
+        </div>
+      </div>
+
+      <div id="feed-commented" style="display: none;">
+        <div class="news-feed-item featured-link">
+          <a href="./srub-besedka.html" class="news-feed-title">Пятеро липчан унесли с базы отдыха бревенчатую беседку и забыли, где её оставили</a>
+          <div class="news-feed-cat">Происшествия • 131</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./olesya-kabachok.html" class="news-feed-title">В Липецке дачница вывела морозостойкий гигантский кабачок. Горожане в панике</a>
+          <div class="news-feed-cat">Общество • 118</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./matvey-mayor.html" class="news-feed-title">В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром</a>
+          <div class="news-feed-cat">Политика • 102</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./timur-ford.html" class="news-feed-title">Липчанин побил мировой рекорд по беспрерывной езде, проведя 84 часа за рулём «Форда»</a>
+          <div class="news-feed-cat">Общество • 96</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./plekhanova-yama.html" class="news-feed-title">ЖЭК списал вечную яму на Плеханова на чёрную дыру, а жильцы запустили туда карасей</a>
+          <div class="news-feed-cat">Общество • 93</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./medvedev-dacha.html" class="news-feed-title">В Липецке местный житель разгромил Даниила Медведева со счётом 6:0, 6:0</a>
+          <div class="news-feed-cat">Спорт • 89</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./moscow-tir.html" class="news-feed-title">Липчанин в московском тире поразил одной пулей две мишени сквозь бетонную стену</a>
+          <div class="news-feed-cat">Происшествия • 84</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./malibu-parking.html" class="news-feed-title">В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья</a>
+          <div class="news-feed-cat">Происшествия • 74</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./zeleny-ostrov.html" class="news-feed-title">Липчанин отдал 42 532 рубля за 34 минуты одиночества на Зеленом острове</a>
+          <div class="news-feed-cat">Общество • 63</div>
+        </div>
+        <div class="news-feed-item featured-link">
+          <a href="./galina-lyzhi.html" class="news-feed-title">«Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины</a>
+          <div class="news-feed-cat">Общество • Видео • 48</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CENTRAL ARTICLE -->
+    <article class="article-column">
+      <div class="article-meta-top">
+        <a href="./index.html?rubric=incidents" class="rubric-pill">Происшествия</a>
+        <div class="article-meta-right">
+          <span class="views-count">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>8 124</span>
+          </span>
+          <span>сегодня, 11:45</span>
+          <button class="font-toggle" onclick="toggleFontSize()" title="Изменить размер шрифта">A+</button>
+        </div>
+      </div>
+
+      <h1 class="article-title">Тариф «С собой»: пятеро липчан унесли с базы отдыха бревенчатую беседку и наутро забыли, где её оставили</h1>
+
+      <p class="article-lead">
+        Отдыхавшим настолько приглянулся арендованный у реки домик, что компания впятером взвалила его на плечи и ушла в ночь, аккуратно оставив на снегу один лишь мангал. Вернуть постройку не помогли ни приезд полиции, ни суровый звонок смотрителя базы — сами похитители ничего не помнят.
+      </p>
+
+      <!-- ВИДЕО 1 (СРАЗУ ПОСЛЕ ЛИДА) -->
+      <div class="media-box">
+        <video
+          src="./media/srub.mp4"
+          controls
+          playsinline
+          preload="metadata"
+          onerror="this.style.display='none'; document.getElementById('srubVideoPlaceholder').classList.add('visible');"
+        ></video>
+        <div class="video-placeholder" id="srubVideoPlaceholder">
+          <span class="video-placeholder-badge">Видео с места событий</span>
+          <div class="video-placeholder-title">Хроника ночного выноса беседки</div>
+          <div class="video-placeholder-sub">Плеер автоматически активируется после загрузки файла media/srub.mp4</div>
+        </div>
+        <div class="media-caption">
+          <span>Хроника образцово-показательного выноса: от девиза «Хороший сруб, надо брать!» и строевого марша с постройкой на плечах.</span>
+          <span class="watermark-tag">gorod48.ru</span>
+        </div>
+      </div>
+
+      <div class="article-body" id="articleBody">
+        <p>
+          Зимней ночью пятеро жителей Липецка арендовали бревенчатую беседку на берегу замёрзшей реки, чтобы впервые с прошлого Нового года собраться полным составом. Атмосфера зашла настолько удачно, что в разгар вечера компания единогласно вынесла вердикт «Хороший сруб, надо брать!» — после чего пятеро мужчин дружно подняли постройку на плечи и унесли её в темноту, ювелирно обойдя стоящий рядом мангал.
+        </p>
+
+        <p>
+          Прибывший на берег наряд полиции долго изучал при свете фонаря ровный прямоугольный след на снегу, но быстро зашёл в тупик. Как пояснили юристы, у сруба нет капитального фундамента, а значит, формально это не кража недвижимости, а «крупногабаритный самовывоз садового инвентаря».
+        </p>
+
+        <!-- ВРЕЗКА ПЕРЕЛИНКОВКИ -->
+        <aside class="read-also-box">
+          <div class="read-also-label">Читайте также в рубрике «Общество»</div>
+          <a href="./plekhanova-yama.html" class="read-also-link">
+            «Это не халтура, а чёрная дыра»: ЖЭК списал вечную яму у дома №50 на ул. Плеханова на межпространственную аномалию, а жильцы запустили туда карасей →
+          </a>
+        </aside>
+
+        <p>
+          Тогда в дело вступил главный аргумент базы — суровый смотритель, который дозвонился до гостей и коротко потребовал вернуть беседку, пообещав в противном случае «прийти сам». Участники похода в долгу не остались и записали развёрнутый видеоответ прямо изнутри беглой постройки: назвали оппонента «старым хреном», напомнили, что не виделись целый год, призвали не морочить им голову и вежливо пожелали «всех благ».
+        </p>
+
+        <!-- ВИДЕО 2 (ПОСЛЕ ТРЕТЬЕГО АБЗАЦА) -->
+        <div class="media-box">
+          <video
+            src="./media/zvonok.mp4"
+            controls
+            playsinline
+            preload="metadata"
+            onerror="this.style.display='none'; document.getElementById('zvonokVideoPlaceholder').classList.add('visible');"
+          ></video>
+          <div class="video-placeholder" id="zvonokVideoPlaceholder">
+            <span class="video-placeholder-badge">Эксклюзив редакции</span>
+            <div class="video-placeholder-title">Запись переговоров сторон</div>
+            <div class="video-placeholder-sub">Плеер автоматически активируется после загрузки файла media/zvonok.mp4</div>
+          </div>
+          <div class="media-caption">
+            <span>Запись напряжённых переговоров сторон: лаконичный ультиматум представителя базы отдыха.</span>
+            <span class="watermark-tag">gorod48.ru</span>
+          </div>
+        </div>
+
+        <p>
+          Оценив уровень дипломатии и тот факт, что при выносе не пострадал даже соседний куст, администрация базы решила не доводить дело до силовой фазы и просто добавила в прайс новый тариф — «Беседка с самовывозом». Условие одно: вернуть брёвна на берег до полудня, иначе сгорает залог, а дальше начнёт капать аренда с видом на спальный район.
+        </p>
+
+        <p>
+          Главная проблема в том, что наутро никто из пятерых не помнит маршрута. Из зацепок в телефоне остались только нарезка ночного марш-броска. Сейчас компания в складчину ищет манипулятор и по городским чатам пытается выяснить, в каком микрорайоне Липецка они бросили своё временное жильё.
+        </p>
+      </div>
+
+      <div class="article-tags">
+        <a href="./index.html?tag=%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BA%D0%B0" class="tag-pill">беседка</a>
+        <a href="./index.html?tag=%D1%81%D1%80%D1%83%D0%B1" class="tag-pill">сруб</a>
+        <a href="./index.html?tag=%D0%B1%D0%B0%D0%B7%D0%B0%20%D0%BE%D1%82%D0%B4%D1%8B%D1%85%D0%B0" class="tag-pill">база отдыха</a>
+        <a href="./index.html?tag=%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%8F" class="tag-pill">происшествия</a>
+        <a href="./index.html?tag=%D0%9B%D0%B8%D0%BF%D0%B5%D1%86%D0%BA" class="tag-pill">Липецк</a>
+      </div>
+
+      <!-- RELATED NEWS BLOCK -->
+      <section class="related-block" aria-label="Другие новости портала">
+        <div class="related-block-header">
+          <span>Другие материалы выпуска</span>
+          <a href="./index.html" style="font-size: 12.5px; color: var(--g48-green);">Все новости →</a>
+        </div>
+        <div class="related-grid">
+          <a href="./plekhanova-yama.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Общество</div>
+              <div class="related-card-title">«Это не халтура, а чёрная дыра»: ЖЭК списал вечную яму на ул. Плеханова на аномалию, а жильцы запустили туда карасей</div>
+            </div>
+            <div class="related-card-meta">6 510 просмотров • 93 комментария</div>
+          </a>
+          <a href="./moscow-tir.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Происшествия</div>
+              <div class="related-card-title">Липчанин в московском тире «по-бекмамбетовски» поразил одной пулей две мишени — перед собой и за бетонной стеной за спиной</div>
+            </div>
+            <div class="related-card-meta">5 840 просмотров • 84 комментария</div>
+          </a>
+          <a href="./timur-ford.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Общество</div>
+              <div class="related-card-title">Липчанин побил мировой рекорд по беспрерывной езде, проведя 84 часа за рулём «Форда»</div>
+            </div>
+            <div class="related-card-meta">7 315 просмотров • 96 комментариев</div>
+          </a>
+          <a href="./malibu-parking.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Происшествия</div>
+              <div class="related-card-title">В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья</div>
+            </div>
+            <div class="related-card-meta">3 412 просмотров • 74 комментария</div>
+          </a>
+          <a href="./medvedev-dacha.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Спорт</div>
+              <div class="related-card-title">В Липецке местный житель разгромил Даниила Медведева со счётом 6:0, 6:0 после четырёхчасовых «переговоров» на даче</div>
+            </div>
+            <div class="related-card-meta">4 190 просмотров • 89 комментариев</div>
+          </a>
+          <a href="./zeleny-ostrov.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Общество</div>
+              <div class="related-card-title">Липчанин отдал 42 532 рубля 50 копеек за 34 минуты одиночества на Зеленом острове и подал иск на 4 млрд</div>
+            </div>
+            <div class="related-card-meta">2 841 просмотр • 63 комментария</div>
+          </a>
+          <a href="./olesya-kabachok.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Общество</div>
+              <div class="related-card-title">В Липецке дачница вывела морозостойкий гигантский кабачок. Горожане в панике, специалисты кивают на НЛМК</div>
+            </div>
+            <div class="related-card-meta">6 248 просмотров • 118 комментариев</div>
+          </a>
+          <a href="./matvey-mayor.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Политика</div>
+              <div class="related-card-title">В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром. В кулуарах его уличили в низкой квалификации</div>
+            </div>
+            <div class="related-card-meta">5 114 просмотров • 102 комментария</div>
+          </a>
+          <a href="./galina-lyzhi.html" class="related-card">
+            <div>
+              <div class="related-card-cat">Общество • Видео</div>
+              <div class="related-card-title">«Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины набрал тысячи просмотров в сети</div>
+            </div>
+            <div class="related-card-meta">1 428 просмотров • 48 комментариев</div>
+          </a>
+        </div>
+      </section>
+
+      <!-- COMMENTS -->
+      <section class="comments-block">
+        <div class="comments-header">Комментарии (3)</div>
+        <div class="comments-notice">Комментирование доступно только авторизованным пользователям портала.</div>
+
+        <div class="comment-item">
+          <div class="comment-top">
+            <span class="comment-author">Сокол48</span>
+            <span class="comment-time">17 минут назад</span>
+          </div>
+          <div class="comment-text">Мужики, забирайте скорее, она у нас за гаражами припаркована! Сосед уже закинул внутрь комплект зимней резины и на полном серьёзе доказывает, что это его новый сарай.</div>
+          <div class="comment-votes">
+            <span class="vote-plus">+118</span>
+            <span class="vote-minus">-1</span>
+          </div>
+        </div>
+
+        <div class="comment-item">
+          <div class="comment-top">
+            <span class="comment-author">Предприниматель48</span>
+            <span class="comment-time">11 минут назад</span>
+          </div>
+          <div class="comment-text">Снимаю шляпу перед базой: никаких истерик, сразу новый тариф и работа с залогом. На следующие выходные ждём услугу «доставка бани прямо к подъезду».</div>
+          <div class="comment-votes">
+            <span class="vote-plus">+89</span>
+            <span class="vote-minus">-2</span>
+          </div>
+        </div>
+
+        <div class="comment-item">
+          <div class="comment-top">
+            <span class="comment-author">Липчанин48</span>
+            <span class="comment-time">4 минуты назад</span>
+          </div>
+          <div class="comment-text">Тащить целый сруб по сугробам под «Не для меня придёт весна» — это мощно. Но полиция с фонариком над пустым сугробом — вообще шедевр. Ребята, если дед с кувалдой вас всё-таки найдёт — напишите, чем кончилось.</div>
+          <div class="comment-votes">
+            <span class="vote-plus">+142</span>
+            <span class="vote-minus">0</span>
+          </div>
+        </div>
+      </section>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © Gorod48.ru — Липецкий информационно-справочный портал. 16+
+    </div>
+  </footer>
+
+  <!-- Старый скрипт встроен автономно, чтобы не конфликтовать с assets/app.js портала Ogorod48 -->
+  <script>
+function switchTab(tab, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const pop = document.getElementById('feed-popular');
+  const com = document.getElementById('feed-commented');
+  if (pop) pop.style.display = tab === 'popular' ? 'block' : 'none';
+  if (com) com.style.display = tab === 'commented' ? 'block' : 'none';
+}
+
+function toggleFontSize() {
+  const body = document.getElementById('articleBody');
+  if (body) body.classList.toggle('large-text');
+}
+
+function toggleMobileMenu(forceState) {
+  const drawer = document.getElementById('mobileDrawer');
+  const backdrop = document.getElementById('drawerBackdrop');
+  if (!drawer || !backdrop) return;
+
+  const isOpen = typeof forceState === 'boolean'
+    ? forceState
+    : !drawer.classList.contains('open');
+
+  drawer.classList.toggle('open', isOpen);
+  backdrop.classList.toggle('open', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('a[href="#"]').forEach(link => {
+    link.addEventListener('click', e => e.preventDefault());
+  });
+});
+  </script>
+</body>
+</html>
